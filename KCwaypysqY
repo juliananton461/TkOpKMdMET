@@ -1,0 +1,18 @@
+```python
+import random
+
+words = ["apple", "banana", "orange", "grape", "watermelon"]
+random_word = random.choice(words)
+
+print("Random word selected: " + random_word)
+
+numbers = [1, 2, 3, 4, 5]
+random_number = random.choice(numbers)
+
+print("Random number selected: " + str(random_number))
+
+colors = ["red", "blue", "green", "yellow", "orange"]
+random_color = random.choice(colors)
+
+print("Random color selected: " + random_color)
+```
